@@ -232,6 +232,14 @@ tbody th { font-weight: 600; }
 tbody tr:last-child > * { border-bottom: 0; }
 tbody tr.rota-team th, tbody tr.rota-team td { color: var(--accent); font-weight: 750; }
 
+.site-footer {
+  padding: 0 16px 24px;
+  color: #626e82;
+  font-size: .8125rem;
+  text-align: center;
+}
+.site-footer a:hover { color: var(--accent); }
+
 @media (max-width: 1100px) {
   .frame { width: calc(100% - 64px); }
   .groups { grid-template-columns: repeat(3, minmax(0, 1fr)); }
