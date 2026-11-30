@@ -5,6 +5,7 @@ const status = document.querySelector('#status')
 const refresh = document.querySelector('#refresh')
 const content = document.querySelector('#content')
 const rotaSection = document.querySelector('#rota')
+const routeSection = document.querySelector('#route')
 const workspace = document.querySelector('#workspace')
 const nav = document.querySelector('.stages')
 const dateFormat = new Intl.DateTimeFormat('tr-TR', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Europe/Istanbul' })
@@ -17,12 +18,49 @@ let rotaRank = 0
 let quarterPicks = {}
 let semiPicks = {}
 let refreshTimer
+const selectedGroups = {}
+const shortTeamNames = {
+  2772: 'A. H. Tanpınar Ortaokulu',
+  2781: 'Lanueva Anadolu Marmara',
+  2790: 'Aydın BŞB Spor',
+  2793: 'Bahçeşehir Ayvalıkspor',
+  2794: 'Bahçeşehir Dalaman Bld.',
+  2804: 'Beşiktaş Kabataş Vakfı',
+  2810: 'Büyükçekmece Voleybol Ak.',
+  2815: 'Çanakkale Onsekiz Mart Üni.',
+  2839: 'Eskişehir Şehir Koleji',
+  2861: 'Urban Care İstanbul Ateş',
+  2863: 'Kahramanmaraş BŞB',
+  2880: 'Manisa BŞB Spor',
+  2886: 'İnegöl Orhaniye Voleybol',
+  2895: 'Okura Mersin İhtisas',
+  2897: 'Polat Group Didim Bld.',
+  2904: 'Silopi Bld. Sportif Faal.',
+  2909: 'Söke Saldos Voleybol',
+  2913: 'Media First Tek Metal',
+  2917: 'Turgutlu Bld. Kültür Sanat',
+}
 
 function element(tag, text, className) {
   const item = document.createElement(tag)
   if (text != null) item.textContent = text
   if (className) item.className = className
   return item
+}
+
+function teamLabel(team, fallback) {
+  const fullName = team?.name ?? fallback
+  const shortName = shortTeamNames[team?.id]
+  const label = element('span', null, 'team-name')
+  label.title = fullName
+  if (shortName) {
+    const visible = element('span', shortName)
+    visible.setAttribute('aria-hidden', 'true')
+    label.append(visible, element('span', fullName, 'sr-only'))
+  } else {
+    label.textContent = fullName
+  }
+  return label
 }
 
 function select(label, options, value, onChange) {
@@ -42,71 +80,118 @@ function select(label, options, value, onChange) {
 }
 
 function renderRota() {
-  const rota = snapshot.groups.find(({ number }) => number === 6)?.teams.find(({ id }) => id === rotaId)
-  const entry = Object.entries(projection).find(([, slots]) => slots.some(({ team }) => team?.id === rotaId))
-  const club = element('div', null, 'club')
+  const teams = snapshot.groups.find(({ number }) => number === 6)?.teams ?? []
+  const rota = teams.find(({ id }) => id === rotaId)
+  const club = element('div', null, 'club-summary')
+  const header = element('header', null, 'club-header')
   const heading = element('h2', 'Rota Koleji')
   heading.id = 'rota-title'
-  club.append(heading)
-  if (rota) {
-    const stats = element('dl', null, 'club-stats')
-    for (const [label, value] of [['Lig sırası', `${rota.rank}.`], ['Galibiyet', rota.wins], ['Puan', rota.points]]) {
-      const stat = element('div')
-      stat.append(element('dt', label), element('dd', value))
-      stats.append(stat)
-    }
-    club.append(element('p', '6. Grup'), stats)
-  } else {
-    club.append(element('p', '6. Grup / Takım verisi bulunamadı.'))
+  header.append(heading, element('span', '6. Grup'))
+  club.append(header)
+
+  const table = element('table', null, 'club-table')
+  table.append(element('caption', 'Güncel lig sıralaması'))
+  const head = table.createTHead().insertRow()
+  for (const label of ['Sıra', 'Takım', 'G', 'P']) {
+    const cell = element('th', label)
+    cell.scope = 'col'
+    if (label === 'G') cell.setAttribute('aria-label', 'Galibiyet')
+    if (label === 'P') cell.setAttribute('aria-label', 'Puan')
+    head.append(cell)
   }
+  const body = table.createTBody()
+  const featured = teams.slice(0, 3)
+  if (rota && rota.rank > 3) featured.push(rota)
+  for (const team of featured) {
+    const row = body.insertRow()
+    const isRota = team.id === rotaId
+    if (isRota) row.classList.add('rota-team')
+    const name = element('th')
+    name.append(teamLabel(isRota ? { ...team, name: 'Rota Koleji' } : team))
+    name.scope = 'row'
+    row.append(element('td', team.rank), name, element('td', team.wins), element('td', team.points))
+  }
+  if (featured.length) club.append(table)
+  if (!rota) club.append(element('p', 'Rota Koleji’nin lig sırası bulunamadı.', 'rail-note'))
+  const standings = element('button', '6. Grup tablosunu aç', 'text-action')
+  standings.type = 'button'
+  standings.addEventListener('click', () => {
+    leagueGroup = 6
+    setView('league')
+    workspace.querySelector('h2').focus()
+  })
+  club.append(standings)
+  rotaSection.replaceChildren(club)
+
   if (rota && !snapshot.excludedTeamIds.includes(rotaId)) {
-    club.append(select('Lig senaryosu', [[0, 'Güncel sıralama'], [1, 'Rota 1. bitirirse'], [2, 'Rota 2. bitirirse']], rotaRank, (value) => {
+    const scenario = element('div', null, 'scenario-panel')
+    scenario.append(select('Lig senaryosu', [[0, 'Güncel sıralama'], [1, 'Rota 1. bitirirse'], [2, 'Rota 2. bitirirse']], rotaRank, (value) => {
       rotaRank = Number(value)
       quarterPicks = {}
       semiPicks = {}
+      for (const stage of ['semi', 'final']) delete selectedGroups[stage]
       render()
       rotaSection.querySelector('select')?.focus()
     }))
+    rotaSection.append(scenario)
   }
-  const path = element('div', null, 'path')
-  if (entry) {
-    const [group, slots] = entry
-    const opponents = element('div', null, 'path-step opponents')
-    const openGroup = element('button', `${group} Grubu`, 'group-link')
-    openGroup.type = 'button'
-    openGroup.setAttribute('aria-label', `Çeyrek final ${group} Grubunu göster`)
-    openGroup.addEventListener('click', () => {
-      setView('quarter')
-      workspace.querySelector('.rota-group h3')?.focus()
-    })
-    const list = element('ul')
-    for (const slot of slots.filter(({ team }) => team?.id !== rotaId)) {
-      list.append(element('li', slot.team?.name ?? `${slot.group}. Grup ${slot.rank}. kontenjanı`))
-    }
-    opponents.append(element('h3', 'Çeyrek final'), openGroup, list)
-    const semifinal = element('div', null, 'path-step')
-    const finals = element('div', null, 'path-step')
-    const semifinalList = element('ul', null, 'route-list')
-    const finalList = element('ul', null, 'route-list')
-    for (const rank of [1, 2]) {
-      const letter = route(semi, group, rank)
-      const semifinalRow = element('li')
-      semifinalRow.append(element('span', `Çeyrekte ${rank}. sıra`), element('strong', `${letter} Grubu`))
-      semifinalList.append(semifinalRow)
-      const finalRow = element('li')
-      finalRow.append(element('strong', `Yarı final ${letter} Grubu`), element('span', `1. sıra → ${route(final, letter, 1)}  /  2. sıra → ${route(final, letter, 2)}`))
-      finalList.append(finalRow)
-    }
-    semifinal.append(element('h3', 'Yarı final'), semifinalList)
-    finals.append(element('h3', 'Final'), finalList)
-    path.append(opponents, semifinal, finals)
-  } else {
-    path.append(element('p', 'Rota Koleji için bu puan durumunda çeyrek final kontenjanı görünmüyor.'))
-  }
-  rotaSection.replaceChildren(club, path)
 }
 
-function groupCard(letter, slots, choices, candidates = () => []) {
+function rotaEntry(groups) {
+  return Object.entries(groups).find(([, slots]) => slots.some(({ team }) => team?.id === rotaId))
+}
+
+function renderRoute() {
+  const heading = element('h2', 'Rota’nın play-off yolu')
+  heading.id = 'route-title'
+  const entry = rotaEntry(projection)
+  if (!entry) {
+    routeSection.replaceChildren(heading, element('p', 'Bu senaryoda Rota Koleji için çeyrek final kontenjanı görünmüyor.', 'description'))
+    return
+  }
+
+  const [group, slots] = entry
+  const opponents = element('div', null, 'route-opponents')
+  const openGroup = element('button', `${group} Grubu`, 'group-link')
+  openGroup.type = 'button'
+  openGroup.setAttribute('aria-label', `Çeyrek final ${group} Grubunu göster`)
+  openGroup.addEventListener('click', () => {
+    setView('quarter')
+    workspace.querySelector('.rota-group h3')?.focus()
+  })
+  const list = element('ul')
+  for (const slot of slots.filter(({ team }) => team?.id !== rotaId)) {
+    const item = element('li')
+    item.append(teamLabel(slot.team, `${slot.group}. Grup ${slot.rank}. kontenjanı`))
+    list.append(item)
+  }
+  opponents.append(element('h3', 'Çeyrek final rakipleri'), openGroup, list)
+
+  const table = element('table', null, 'route-table')
+  table.append(element('caption', 'Yarı final ve final senaryoları'))
+  const head = table.createTHead().insertRow()
+  for (const label of ['Çeyrek final sırası', 'Yarı final grubu', 'Yarı finalde 1. olursa', 'Yarı finalde 2. olursa']) {
+    const cell = element('th', label)
+    cell.scope = 'col'
+    head.append(cell)
+  }
+  const body = table.createTBody()
+  for (const rank of [1, 2]) {
+    const letter = route(semi, group, rank)
+    const row = body.insertRow()
+    const rankCell = element('th', `${rank}. sıra`)
+    rankCell.scope = 'row'
+    row.append(rankCell, element('td', `${letter} Grubu`))
+    for (const semiRank of [1, 2]) row.append(element('td', `${route(final, letter, semiRank)} Grubu`, 'final-cell'))
+  }
+  const matrix = element('div', null, 'route-matrix')
+  matrix.append(table)
+  const routeBody = element('div', null, 'route-body')
+  routeBody.append(opponents, matrix)
+  routeSection.replaceChildren(heading, routeBody)
+}
+
+function groupCard(letter, slots, choices, candidates = () => [], compact = false) {
   const card = element('article', null, 'group-card')
   if (slots.some(({ team }) => team?.id === rotaId)) card.classList.add('rota-group')
   const header = element('header')
@@ -115,30 +200,42 @@ function groupCard(letter, slots, choices, candidates = () => []) {
   header.append(title)
   if (card.classList.contains('rota-group')) header.append(element('span', 'Rota Koleji'))
   card.append(header)
+  const body = element('div', null, 'group-body')
+  const roster = element('div', null, 'group-roster')
+  if (!compact) roster.append(element('h4', 'Takımlar', 'detail-title'))
   const list = element('ul', null, 'teams')
   const sourceLabel = ({ quarter: 'Lig', semi: 'Çeyrek final', final: 'Yarı final' })[activeView]
   const slotLabel = ({ group, rank }) => `${group}${activeView === 'quarter' ? '.' : ''} Grubu · ${rank}. ${activeView === 'quarter' ? 'kontenjan' : 'sıra'}`
   for (const slot of slots) {
     const row = element('li', null, slot.team?.id === rotaId ? 'rota-team' : '')
-    row.append(element('strong', slot.team?.name ?? slotLabel(slot)))
+    const name = element('strong')
+    name.append(teamLabel(slot.team, slotLabel(slot)))
+    row.append(name)
     if (slot.team) {
       const transferred = activeView === 'quarter' && slot.team.rank !== slot.rank
       const detail = transferred ? ` / TVF sırası ${slot.team.rank}` : ''
-      row.append(element('small', `${sourceLabel} ${slotLabel(slot)}${detail}`))
+      const source = `${sourceLabel} ${slotLabel(slot)}${detail}`
+      const label = element('small', source)
+      label.title = source
+      row.append(label)
     } else {
       const options = candidates(slot)
       if (options.length) {
         const details = element('details', null, 'candidates')
         details.append(element('summary', `${options.length} aday takım`))
         const names = element('ul')
-        for (const team of options) names.append(element('li', team.name))
+        for (const team of options) {
+          const item = element('li')
+          item.append(teamLabel(team))
+          names.append(item)
+        }
         details.append(names)
         row.append(details)
       }
     }
     list.append(row)
   }
-  card.append(list)
+  roster.append(list)
 
   if (choices && slots.some(({ team }) => team)) {
     const controls = element('div', null, 'group-controls')
@@ -164,20 +261,22 @@ function groupCard(letter, slots, choices, candidates = () => []) {
       control.querySelector('select').dataset.pick = `${letter}${rank}`
       controls.append(control)
     }
-    card.append(controls)
+    roster.append(controls)
   }
   const matches = element('details', null, 'matches')
+  matches.open = !compact
   matches.append(element('summary', '6 grup maçı'))
   const fixtures = element('ul')
   slots.forEach((home, index) => {
     for (const away of slots.slice(index + 1)) {
       const match = element('li')
-      match.append(element('span', home.team?.name ?? slotLabel(home)), element('span', '–'), element('span', away.team?.name ?? slotLabel(away)))
+      match.append(teamLabel(home.team, slotLabel(home)), element('span', '–'), teamLabel(away.team, slotLabel(away)))
       fixtures.append(match)
     }
   })
   matches.append(fixtures)
-  card.append(matches)
+  body.append(roster, matches)
+  card.append(body)
   return card
 }
 
@@ -222,7 +321,8 @@ function renderStandings() {
   const body = element('tbody')
   for (const team of snapshot.groups.find(({ number }) => number === leagueGroup).teams) {
     const row = element('tr', null, team.id === rotaId ? 'rota-team' : '')
-    const teamName = element('th', team.name)
+    const teamName = element('th')
+    teamName.append(teamLabel(team))
     teamName.scope = 'row'
     if (snapshot.excludedTeamIds.includes(team.id)) teamName.append(element('small', '1. Lig’de takımı var · Madde 2.8'))
     row.append(element('td', team.rank), teamName)
@@ -238,29 +338,68 @@ function renderStandings() {
 function renderView() {
   const heading = element('h2', titles[activeView])
   heading.id = 'view-title'
+  heading.tabIndex = -1
   const descriptions = {
-    quarter: '8 grup / İlk iki takım yarı finale çıkar. Yarı final senaryosu için grup sıralarını seçin.',
-    semi: '4 grup / İlk iki takım finale çıkar. Takımlar çeyrek final seçimlerinizle belirlenir.',
-    final: '2 grup / Her grubun ilk iki takımı 1. Lig’e yükselir. Takımlar yarı final seçimlerinizle belirlenir.',
-    league: 'TVF’nin yayımladığı lig sıralaması. O: Oynanan, G: Galibiyet, M: Mağlubiyet.',
+    quarter: '8 grup. Yarı final senaryosu için her gruptaki ilk iki sırayı seçin.',
+    semi: 'Her grubun ilk iki takımı finale çıkar. Takımlar çeyrek final seçimlerinizden gelir.',
+    final: 'Her grubun ilk iki takımı 1. Lig’e yükselir. Takımlar yarı final seçimlerinizden gelir.',
+    league: 'TVF’nin yayımladığı lig sıralaması. O oynanan maçları, G galibiyetleri, M mağlubiyetleri gösterir.',
   }
   const groups = element('div', null, 'groups')
   if (activeView === 'league') {
     workspace.replaceChildren(heading, element('p', descriptions[activeView], 'description'), renderStandings())
     return
   }
+  if (activeView === 'quarter') {
+    groups.classList.add('quarter-grid')
+    for (const [letter, slots] of Object.entries(projection)) {
+      groups.append(groupCard(letter, slots, quarterPicks, undefined, true))
+    }
+    workspace.replaceChildren(heading, element('p', descriptions.quarter, 'description'), groups)
+    return
+  }
   const semiTeams = selectedTeamsForSemi()
-  const stages = { quarter: projection, semi: semiTeams,
+  const stages = { semi: semiTeams,
     final: Object.fromEntries(Object.entries(final).map(([letter, slots]) => [letter, selectedTeams(slots, semiTeams, semiPicks)])) }
-  const choices = { quarter: quarterPicks, semi: semiPicks }
+  const choices = { semi: semiPicks }
   const candidates = { semi: quarterCandidates, final: (slot) => semiCandidates(slot, semiTeams) }
-  for (const [letter, slots] of Object.entries(stages[activeView])) groups.append(groupCard(letter, slots, choices[activeView], candidates[activeView]))
-  workspace.replaceChildren(heading, element('p', descriptions[activeView], 'description'), groups)
+  const stageGroups = stages[activeView]
+  const rotaGroup = rotaEntry(stageGroups)?.[0]
+  const selectedGroup = selectedGroups[activeView] ?? rotaGroup ?? Object.keys(stageGroups)[0]
+  const picker = element('div', null, 'group-picker')
+  picker.setAttribute('role', 'group')
+  picker.setAttribute('aria-label', `${titles[activeView]} grup seçimi`)
+  for (const letter of [...Object.keys(stageGroups), 'all']) {
+    const button = element('button', letter === 'all' ? 'Tüm gruplar' : `${letter} Grubu`)
+    button.type = 'button'
+    button.dataset.group = letter
+    button.setAttribute('aria-pressed', String(selectedGroup === letter))
+    if (letter === rotaGroup) {
+      button.classList.add('rota-option')
+      button.setAttribute('aria-label', `${letter} Grubu, Rota Koleji`)
+    }
+    button.addEventListener('click', () => {
+      selectedGroups[activeView] = letter
+      renderView()
+      workspace.querySelector(`[data-group="${letter}"]`)?.focus()
+    })
+    picker.append(button)
+  }
+  if (selectedGroup === 'all') {
+    for (const [letter, slots] of Object.entries(stageGroups)) {
+      groups.append(groupCard(letter, slots, choices[activeView], candidates[activeView], true))
+    }
+  } else {
+    groups.classList.add('group-detail')
+    groups.append(groupCard(selectedGroup, stageGroups[selectedGroup], choices[activeView], candidates[activeView]))
+  }
+  workspace.replaceChildren(heading, element('p', descriptions[activeView], 'description'), picker, groups)
 }
 
 function render() {
   projection = createProjection(snapshot, rotaRank)
   renderRota()
+  renderRoute()
   renderView()
 }
 

@@ -25,15 +25,20 @@
       </div>
       <div class="sync"><span id="status" role="status">TVF puan durumu yükleniyor…</span><button id="refresh" type="button" disabled>Veriyi yenile</button></div>
     </section>
-    <div id="content" hidden>
-      <section id="rota" class="rota" aria-labelledby="rota-title"></section>
-      <nav class="stages" aria-label="Fikstür ve puan durumu">
-        <button data-view="quarter" aria-pressed="true">Çeyrek final</button>
-        <button data-view="semi" aria-pressed="false">Yarı final</button>
-        <button data-view="final" aria-pressed="false">Final</button>
-        <button data-view="league" aria-pressed="false">Puan durumu</button>
-      </nav>
-      <section class="workspace" id="workspace" aria-labelledby="view-title"></section>
+    <div id="content" class="dashboard" hidden>
+      <aside id="rota" class="club-rail" aria-labelledby="rota-title"></aside>
+      <div class="main-column">
+        <section id="route" class="route-board" aria-labelledby="route-title"></section>
+        <div class="fixture-board">
+          <nav class="stages" aria-label="Fikstür ve puan durumu">
+            <button type="button" data-view="quarter" aria-pressed="true">Çeyrek final</button>
+            <button type="button" data-view="semi" aria-pressed="false">Yarı final</button>
+            <button type="button" data-view="final" aria-pressed="false">Final</button>
+            <button type="button" data-view="league" aria-pressed="false">Puan durumu</button>
+          </nav>
+          <section class="workspace" id="workspace" aria-labelledby="view-title"></section>
+        </div>
+      </div>
     </div>
   </main>
   <footer class="site-footer">
