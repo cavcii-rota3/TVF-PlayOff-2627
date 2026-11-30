@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#17243c">
+  <title>Play-off Fikstürü | Rota Koleji</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <header class="top"><div class="frame masthead">
+    <a href="/" class="brand"><span class="brand-mark" aria-hidden="true">RK</span><span>Rota Koleji <small>Spor Kulübü</small></span></a>
+    <div class="mast-links">
+      <a href="https://tvf.org.tr/lig/kadinlar-2-ligi?sekme=puan-durumu" target="_blank" rel="noopener">TVF puan durumu ↗</a>
+      <a href="https://tvf.org.tr/storage/89505/2026-2027_2Lig_Kadinlar_Statusu.pdf" target="_blank" rel="noopener">Lig statüsü ↗</a>
+    </div>
+  </div></header>
+  <main class="frame">
+    <section class="overview" aria-labelledby="page-title">
+      <div class="intro">
+        <h1 id="page-title">Play-off fikstürü</h1>
+        <p>Uzman Posta Kadınlar 2. Ligi <span class="season">2026–2027</span></p>
+      </div>
+      <div class="sync"><span id="status" role="status">TVF puan durumu yükleniyor…</span><button id="refresh" type="button" disabled>Veriyi yenile</button></div>
+    </section>
+    <div id="content" hidden>
+      <section id="rota" class="rota" aria-labelledby="rota-title"></section>
+      <nav class="stages" aria-label="Fikstür ve puan durumu">
+        <button data-view="quarter" aria-pressed="true">Çeyrek final</button>
+        <button data-view="semi" aria-pressed="false">Yarı final</button>
+        <button data-view="final" aria-pressed="false">Final</button>
+        <button data-view="league" aria-pressed="false">Puan durumu</button>
+      </nav>
+      <section class="workspace" id="workspace" aria-labelledby="view-title"></section>
+    </div>
+  </main>
+</body>
+</html>

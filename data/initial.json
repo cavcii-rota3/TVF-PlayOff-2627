@@ -1,0 +1,2037 @@
+{
+  "season": "2026-2027",
+  "fetchedAt": "2026-11-30T12:22:06.338Z",
+  "groups": [
+    {
+      "number": 1,
+      "teams": [
+        {
+          "id": "2804",
+          "name": "BEŞİKTAŞ BJK KABATAŞ VAKFI OKULLARI",
+          "rank": 1,
+          "played": 9,
+          "wins": 9,
+          "losses": 0,
+          "points": 27,
+          "setsWon": 27,
+          "setsLost": 1
+        },
+        {
+          "id": "2918",
+          "name": "TÜRK HAVA YOLLARI",
+          "rank": 2,
+          "played": 9,
+          "wins": 8,
+          "losses": 1,
+          "points": 23,
+          "setsWon": 24,
+          "setsLost": 5
+        },
+        {
+          "id": "2809",
+          "name": "BÜYÜK REŞİTPAŞA ORTAOKULU",
+          "rank": 3,
+          "played": 9,
+          "wins": 6,
+          "losses": 3,
+          "points": 19,
+          "setsWon": 22,
+          "setsLost": 12
+        },
+        {
+          "id": "2787",
+          "name": "ARNAVUTKÖY BLD. SPOR",
+          "rank": 4,
+          "played": 9,
+          "wins": 5,
+          "losses": 4,
+          "points": 15,
+          "setsWon": 19,
+          "setsLost": 17
+        },
+        {
+          "id": "2792",
+          "name": "BAHÇELİEVLER BLD. SPOR",
+          "rank": 5,
+          "played": 9,
+          "wins": 5,
+          "losses": 4,
+          "points": 14,
+          "setsWon": 16,
+          "setsLost": 14
+        },
+        {
+          "id": "2816",
+          "name": "ÇATALCA BLD. SPOR",
+          "rank": 6,
+          "played": 9,
+          "wins": 4,
+          "losses": 5,
+          "points": 11,
+          "setsWon": 13,
+          "setsLost": 20
+        },
+        {
+          "id": "2928",
+          "name": "YEŞİLYURT",
+          "rank": 7,
+          "played": 9,
+          "wins": 4,
+          "losses": 5,
+          "points": 10,
+          "setsWon": 15,
+          "setsLost": 21
+        },
+        {
+          "id": "2798",
+          "name": "BAŞAKŞEHİR VOLEYBOL",
+          "rank": 8,
+          "played": 9,
+          "wins": 2,
+          "losses": 7,
+          "points": 6,
+          "setsWon": 10,
+          "setsLost": 24
+        },
+        {
+          "id": "2805",
+          "name": "BEYLİKDÜZÜ BEYKENT",
+          "rank": 9,
+          "played": 9,
+          "wins": 1,
+          "losses": 8,
+          "points": 5,
+          "setsWon": 9,
+          "setsLost": 24
+        },
+        {
+          "id": "2854",
+          "name": "GÜNGÖREN VOLEYBOL",
+          "rank": 10,
+          "played": 9,
+          "wins": 1,
+          "losses": 8,
+          "points": 5,
+          "setsWon": 9,
+          "setsLost": 26
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "teams": [
+        {
+          "id": "2920",
+          "name": "ÜNSPED",
+          "rank": 1,
+          "played": 9,
+          "wins": 9,
+          "losses": 0,
+          "points": 27,
+          "setsWon": 27,
+          "setsLost": 2
+        },
+        {
+          "id": "2810",
+          "name": "BÜYÜKÇEKMECE VOLEYBOL AKADEMİ",
+          "rank": 2,
+          "played": 9,
+          "wins": 8,
+          "losses": 1,
+          "points": 23,
+          "setsWon": 24,
+          "setsLost": 7
+        },
+        {
+          "id": "2841",
+          "name": "EYÜPSULTAN BLD. SPOR",
+          "rank": 3,
+          "played": 9,
+          "wins": 7,
+          "losses": 2,
+          "points": 21,
+          "setsWon": 22,
+          "setsLost": 7
+        },
+        {
+          "id": "2858",
+          "name": "İBB SPOR KULÜBÜ",
+          "rank": 4,
+          "played": 9,
+          "wins": 6,
+          "losses": 3,
+          "points": 18,
+          "setsWon": 18,
+          "setsLost": 12
+        },
+        {
+          "id": "2903",
+          "name": "SİLİVRİ ÇAĞRIBEY",
+          "rank": 5,
+          "played": 9,
+          "wins": 5,
+          "losses": 4,
+          "points": 16,
+          "setsWon": 18,
+          "setsLost": 14
+        },
+        {
+          "id": "2789",
+          "name": "AVRUPA VOLEYBOL GELİŞİM",
+          "rank": 6,
+          "played": 9,
+          "wins": 4,
+          "losses": 5,
+          "points": 12,
+          "setsWon": 16,
+          "setsLost": 18
+        },
+        {
+          "id": "2910",
+          "name": "SULTANGAZİ BLD. SPOR",
+          "rank": 7,
+          "played": 9,
+          "wins": 2,
+          "losses": 7,
+          "points": 7,
+          "setsWon": 11,
+          "setsLost": 23
+        },
+        {
+          "id": "2862",
+          "name": "İSTANBUL BİZİMKENT SPOR",
+          "rank": 8,
+          "played": 9,
+          "wins": 2,
+          "losses": 7,
+          "points": 6,
+          "setsWon": 8,
+          "setsLost": 23
+        },
+        {
+          "id": "2908",
+          "name": "SMAÇ SPOR",
+          "rank": 9,
+          "played": 9,
+          "wins": 1,
+          "losses": 8,
+          "points": 3,
+          "setsWon": 7,
+          "setsLost": 26
+        },
+        {
+          "id": "2900",
+          "name": "ROBERTEAM",
+          "rank": 10,
+          "played": 9,
+          "wins": 1,
+          "losses": 8,
+          "points": 2,
+          "setsWon": 7,
+          "setsLost": 26
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "teams": [
+        {
+          "id": "2802",
+          "name": "BAYRAMPAŞA BELEDİYE SPOR",
+          "rank": 1,
+          "played": 9,
+          "wins": 8,
+          "losses": 1,
+          "points": 24,
+          "setsWon": 25,
+          "setsLost": 4
+        },
+        {
+          "id": "2842",
+          "name": "FENERBAHÇE MEDICANA",
+          "rank": 2,
+          "played": 9,
+          "wins": 7,
+          "losses": 2,
+          "points": 21,
+          "setsWon": 24,
+          "setsLost": 10
+        },
+        {
+          "id": "2860",
+          "name": "İSTANBUL ANKA",
+          "rank": 3,
+          "played": 8,
+          "wins": 7,
+          "losses": 1,
+          "points": 20,
+          "setsWon": 21,
+          "setsLost": 8
+        },
+        {
+          "id": "2883",
+          "name": "MARMARA AKADEMİ",
+          "rank": 4,
+          "played": 8,
+          "wins": 6,
+          "losses": 2,
+          "points": 18,
+          "setsWon": 19,
+          "setsLost": 7
+        },
+        {
+          "id": "2878",
+          "name": "KUZEY YILDIZLARI SPEED SPOR",
+          "rank": 5,
+          "played": 9,
+          "wins": 6,
+          "losses": 3,
+          "points": 16,
+          "setsWon": 18,
+          "setsLost": 15
+        },
+        {
+          "id": "2781",
+          "name": "LANUEVA KOZMETİK ANADOLU MARMARA",
+          "rank": 6,
+          "played": 9,
+          "wins": 3,
+          "losses": 6,
+          "points": 9,
+          "setsWon": 13,
+          "setsLost": 20
+        },
+        {
+          "id": "2827",
+          "name": "DOĞU AKADEMİ",
+          "rank": 7,
+          "played": 9,
+          "wins": 3,
+          "losses": 6,
+          "points": 6,
+          "setsWon": 11,
+          "setsLost": 24
+        },
+        {
+          "id": "2818",
+          "name": "ÇEKMEKÖY İSTANBUL SPOR",
+          "rank": 8,
+          "played": 9,
+          "wins": 2,
+          "losses": 7,
+          "points": 8,
+          "setsWon": 13,
+          "setsLost": 24
+        },
+        {
+          "id": "2780",
+          "name": "ALTINYURT",
+          "rank": 9,
+          "played": 9,
+          "wins": 2,
+          "losses": 7,
+          "points": 6,
+          "setsWon": 9,
+          "setsLost": 24
+        },
+        {
+          "id": "2861",
+          "name": "URBAN CARE İSTANBUL ATEŞ SPOR",
+          "rank": 10,
+          "played": 9,
+          "wins": 0,
+          "losses": 9,
+          "points": 4,
+          "setsWon": 10,
+          "setsLost": 27
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "teams": [
+        {
+          "id": "2916",
+          "name": "TOYZZ SHOP DİNAMO SPOR",
+          "rank": 1,
+          "played": 8,
+          "wins": 8,
+          "losses": 0,
+          "points": 24,
+          "setsWon": 24,
+          "setsLost": 3
+        },
+        {
+          "id": "2819",
+          "name": "ÇENGELKÖY VOLEYBOL",
+          "rank": 2,
+          "played": 8,
+          "wins": 7,
+          "losses": 1,
+          "points": 20,
+          "setsWon": 22,
+          "setsLost": 7
+        },
+        {
+          "id": "2812",
+          "name": "CAN MİLAN ATLETİK",
+          "rank": 3,
+          "played": 8,
+          "wins": 6,
+          "losses": 2,
+          "points": 18,
+          "setsWon": 18,
+          "setsLost": 7
+        },
+        {
+          "id": "2864",
+          "name": "ASYA KARTALLARI KAMARİN SPOR",
+          "rank": 4,
+          "played": 8,
+          "wins": 5,
+          "losses": 3,
+          "points": 15,
+          "setsWon": 17,
+          "setsLost": 11
+        },
+        {
+          "id": "2846",
+          "name": "GALATASARAY",
+          "rank": 5,
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "points": 13,
+          "setsWon": 14,
+          "setsLost": 13
+        },
+        {
+          "id": "2824",
+          "name": "DEV ATAŞEHİR",
+          "rank": 6,
+          "played": 8,
+          "wins": 3,
+          "losses": 5,
+          "points": 9,
+          "setsWon": 11,
+          "setsLost": 16
+        },
+        {
+          "id": "2777",
+          "name": "ALP SPOR",
+          "rank": 7,
+          "played": 8,
+          "wins": 2,
+          "losses": 6,
+          "points": 5,
+          "setsWon": 6,
+          "setsLost": 20
+        },
+        {
+          "id": "2868",
+          "name": "KARTAL BELEDİYESPOR",
+          "rank": 8,
+          "played": 8,
+          "wins": 1,
+          "losses": 7,
+          "points": 4,
+          "setsWon": 9,
+          "setsLost": 21
+        },
+        {
+          "id": "2788",
+          "name": "ATAŞEHİR KARTALLARI",
+          "rank": 9,
+          "played": 8,
+          "wins": 0,
+          "losses": 8,
+          "points": 0,
+          "setsWon": 1,
+          "setsLost": 24
+        },
+        {
+          "id": "2765",
+          "name": "KARTAL ANADOLU",
+          "rank": 10,
+          "played": 0,
+          "wins": 0,
+          "losses": 0,
+          "points": 0,
+          "setsWon": 0,
+          "setsLost": 0
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "teams": [
+        {
+          "id": "2795",
+          "name": "BALIKESİR B.ŞEHİR BLD. SPOR",
+          "rank": 1,
+          "played": 12,
+          "wins": 11,
+          "losses": 1,
+          "points": 33,
+          "setsWon": 35,
+          "setsLost": 7
+        },
+        {
+          "id": "2815",
+          "name": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ",
+          "rank": 2,
+          "played": 12,
+          "wins": 10,
+          "losses": 2,
+          "points": 31,
+          "setsWon": 32,
+          "setsLost": 6
+        },
+        {
+          "id": "2927",
+          "name": "YEŞİL BAYRAMİÇ",
+          "rank": 3,
+          "played": 12,
+          "wins": 10,
+          "losses": 2,
+          "points": 29,
+          "setsWon": 30,
+          "setsLost": 9
+        },
+        {
+          "id": "2821",
+          "name": "ÇORLU BLD. SPOR",
+          "rank": 4,
+          "played": 12,
+          "wins": 8,
+          "losses": 4,
+          "points": 23,
+          "setsWon": 24,
+          "setsLost": 16
+        },
+        {
+          "id": "2796",
+          "name": "BALIKESİR DSİ",
+          "rank": 5,
+          "played": 12,
+          "wins": 7,
+          "losses": 5,
+          "points": 21,
+          "setsWon": 21,
+          "setsLost": 16
+        },
+        {
+          "id": "2814",
+          "name": "ÇAN KALE SPOR",
+          "rank": 6,
+          "played": 11,
+          "wins": 6,
+          "losses": 5,
+          "points": 18,
+          "setsWon": 20,
+          "setsLost": 16
+        },
+        {
+          "id": "2793",
+          "name": "BAHÇEŞEHİR KOLEJİ AYVALIKSPOR",
+          "rank": 7,
+          "played": 12,
+          "wins": 5,
+          "losses": 7,
+          "points": 13,
+          "setsWon": 18,
+          "setsLost": 28
+        },
+        {
+          "id": "2797",
+          "name": "BANDIRMA ÇELİK SPOR",
+          "rank": 8,
+          "played": 12,
+          "wins": 4,
+          "losses": 8,
+          "points": 12,
+          "setsWon": 14,
+          "setsLost": 27
+        },
+        {
+          "id": "2820",
+          "name": "ÇERKEZKÖY VOLEYBOL AKADEMİ",
+          "rank": 9,
+          "played": 12,
+          "wins": 2,
+          "losses": 10,
+          "points": 8,
+          "setsWon": 12,
+          "setsLost": 31
+        },
+        {
+          "id": "2873",
+          "name": "KIRKLARELİ GENÇLİK SPOR",
+          "rank": 10,
+          "played": 11,
+          "wins": 2,
+          "losses": 9,
+          "points": 7,
+          "setsWon": 13,
+          "setsLost": 29
+        },
+        {
+          "id": "2791",
+          "name": "AYVALIK GELİŞİM SPOR",
+          "rank": 11,
+          "played": 12,
+          "wins": 0,
+          "losses": 12,
+          "points": 0,
+          "setsWon": 2,
+          "setsLost": 36
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "teams": [
+        {
+          "id": "2901",
+          "name": "ROTA KOLEJİ",
+          "rank": 1,
+          "played": 9,
+          "wins": 9,
+          "losses": 0,
+          "points": 27,
+          "setsWon": 27,
+          "setsLost": 1
+        },
+        {
+          "id": "2917",
+          "name": "TURGUTLU BLD. KÜLTÜR SANAT",
+          "rank": 2,
+          "played": 9,
+          "wins": 8,
+          "losses": 1,
+          "points": 24,
+          "setsWon": 25,
+          "setsLost": 4
+        },
+        {
+          "id": "2786",
+          "name": "ARKAS SPOR",
+          "rank": 3,
+          "played": 9,
+          "wins": 7,
+          "losses": 2,
+          "points": 20,
+          "setsWon": 22,
+          "setsLost": 9
+        },
+        {
+          "id": "2848",
+          "name": "GAZİEMİR BLD. SPOR",
+          "rank": 4,
+          "played": 9,
+          "wins": 5,
+          "losses": 4,
+          "points": 16,
+          "setsWon": 18,
+          "setsLost": 16
+        },
+        {
+          "id": "2867",
+          "name": "KARŞIYAKA",
+          "rank": 5,
+          "played": 9,
+          "wins": 5,
+          "losses": 4,
+          "points": 14,
+          "setsWon": 16,
+          "setsLost": 16
+        },
+        {
+          "id": "2776",
+          "name": "AL-KA ALTIN KANATLAR",
+          "rank": 6,
+          "played": 9,
+          "wins": 4,
+          "losses": 5,
+          "points": 12,
+          "setsWon": 13,
+          "setsLost": 17
+        },
+        {
+          "id": "2845",
+          "name": "FORZA SPOR",
+          "rank": 7,
+          "played": 9,
+          "wins": 3,
+          "losses": 6,
+          "points": 10,
+          "setsWon": 14,
+          "setsLost": 19
+        },
+        {
+          "id": "2880",
+          "name": "MANİSA BÜYÜKŞEHİR BELEDİYE SPOR",
+          "rank": 8,
+          "played": 9,
+          "wins": 3,
+          "losses": 6,
+          "points": 7,
+          "setsWon": 11,
+          "setsLost": 23
+        },
+        {
+          "id": "2775",
+          "name": "AKHİSAR GÜCÜ",
+          "rank": 9,
+          "played": 9,
+          "wins": 1,
+          "losses": 8,
+          "points": 3,
+          "setsWon": 7,
+          "setsLost": 26
+        },
+        {
+          "id": "2922",
+          "name": "VENÜS SPOR",
+          "rank": 10,
+          "played": 9,
+          "wins": 0,
+          "losses": 9,
+          "points": 2,
+          "setsWon": 5,
+          "setsLost": 27
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "teams": [
+        {
+          "id": "2897",
+          "name": "POLAT GROUP DİDİM BELEDİYESPOR",
+          "rank": 1,
+          "played": 11,
+          "wins": 11,
+          "losses": 0,
+          "points": 32,
+          "setsWon": 33,
+          "setsLost": 4
+        },
+        {
+          "id": "2853",
+          "name": "GÖZTEPE",
+          "rank": 2,
+          "played": 12,
+          "wins": 10,
+          "losses": 2,
+          "points": 32,
+          "setsWon": 34,
+          "setsLost": 8
+        },
+        {
+          "id": "2923",
+          "name": "VOLKAN GÜÇ SPOR",
+          "rank": 3,
+          "played": 11,
+          "wins": 9,
+          "losses": 2,
+          "points": 26,
+          "setsWon": 27,
+          "setsLost": 11
+        },
+        {
+          "id": "2801",
+          "name": "BAYRAKLI BLD. SPOR",
+          "rank": 4,
+          "played": 12,
+          "wins": 9,
+          "losses": 3,
+          "points": 23,
+          "setsWon": 29,
+          "setsLost": 20
+        },
+        {
+          "id": "2850",
+          "name": "GELİŞİM KOLEJİ",
+          "rank": 5,
+          "played": 12,
+          "wins": 6,
+          "losses": 6,
+          "points": 21,
+          "setsWon": 25,
+          "setsLost": 20
+        },
+        {
+          "id": "2909",
+          "name": "SÖKE BELEDİYE SALDOS VOLEYBOL",
+          "rank": 6,
+          "played": 12,
+          "wins": 5,
+          "losses": 7,
+          "points": 15,
+          "setsWon": 23,
+          "setsLost": 25
+        },
+        {
+          "id": "2790",
+          "name": "AYDIN BÜYÜKŞEHİR BELEDİYE SPOR",
+          "rank": 7,
+          "played": 12,
+          "wins": 5,
+          "losses": 7,
+          "points": 14,
+          "setsWon": 19,
+          "setsLost": 28
+        },
+        {
+          "id": "2830",
+          "name": "EFOR GENÇLİK",
+          "rank": 8,
+          "played": 12,
+          "wins": 4,
+          "losses": 8,
+          "points": 14,
+          "setsWon": 17,
+          "setsLost": 26
+        },
+        {
+          "id": "2929",
+          "name": "YUNUSEMRE BLD. SPOR",
+          "rank": 9,
+          "played": 12,
+          "wins": 4,
+          "losses": 8,
+          "points": 11,
+          "setsWon": 18,
+          "setsLost": 30
+        },
+        {
+          "id": "2778",
+          "name": "ALTAY",
+          "rank": 10,
+          "played": 12,
+          "wins": 2,
+          "losses": 10,
+          "points": 4,
+          "setsWon": 10,
+          "setsLost": 32
+        },
+        {
+          "id": "2779",
+          "name": "ALTINAY SPOR",
+          "rank": 11,
+          "played": 12,
+          "wins": 0,
+          "losses": 12,
+          "points": 0,
+          "setsWon": 5,
+          "setsLost": 36
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "teams": [
+        {
+          "id": "2794",
+          "name": "BAHÇEŞEHİR KOLEJİ DALAMAN BLD.",
+          "rank": 1,
+          "played": 9,
+          "wins": 9,
+          "losses": 0,
+          "points": 27,
+          "setsWon": 27,
+          "setsLost": 2
+        },
+        {
+          "id": "2884",
+          "name": "MARMARİS BLD. SPOR",
+          "rank": 2,
+          "played": 9,
+          "wins": 7,
+          "losses": 2,
+          "points": 22,
+          "setsWon": 23,
+          "setsLost": 7
+        },
+        {
+          "id": "2843",
+          "name": "MUĞLATÜRK FETHİYE ZİRVE",
+          "rank": 3,
+          "played": 9,
+          "wins": 7,
+          "losses": 2,
+          "points": 20,
+          "setsWon": 22,
+          "setsLost": 9
+        },
+        {
+          "id": "2767",
+          "name": "07 MEGA SPOR",
+          "rank": 4,
+          "played": 9,
+          "wins": 7,
+          "losses": 2,
+          "points": 19,
+          "setsWon": 21,
+          "setsLost": 13
+        },
+        {
+          "id": "2784",
+          "name": "GÜRAL PREMİER ANTALYASPOR",
+          "rank": 5,
+          "played": 9,
+          "wins": 5,
+          "losses": 4,
+          "points": 16,
+          "setsWon": 18,
+          "setsLost": 13
+        },
+        {
+          "id": "2891",
+          "name": "MUĞLA SPORTİF AKADEMİ",
+          "rank": 6,
+          "played": 9,
+          "wins": 3,
+          "losses": 6,
+          "points": 8,
+          "setsWon": 11,
+          "setsLost": 21
+        },
+        {
+          "id": "2926",
+          "name": "YESS POOL ANTALYA AÇI KOLEJİ",
+          "rank": 7,
+          "played": 9,
+          "wins": 2,
+          "losses": 7,
+          "points": 8,
+          "setsWon": 13,
+          "setsLost": 22
+        },
+        {
+          "id": "2823",
+          "name": "DENİZLİ B.ŞEHİR BLD. SPOR",
+          "rank": 8,
+          "played": 9,
+          "wins": 2,
+          "losses": 7,
+          "points": 6,
+          "setsWon": 9,
+          "setsLost": 24
+        },
+        {
+          "id": "2774",
+          "name": "AKDENİZ BİLGİ SPOR",
+          "rank": 9,
+          "played": 9,
+          "wins": 2,
+          "losses": 7,
+          "points": 6,
+          "setsWon": 8,
+          "setsLost": 23
+        },
+        {
+          "id": "2834",
+          "name": "ELİT AKDENİZ",
+          "rank": 10,
+          "played": 9,
+          "wins": 1,
+          "losses": 8,
+          "points": 3,
+          "setsWon": 8,
+          "setsLost": 26
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "teams": [
+        {
+          "id": "2886",
+          "name": "MEHMET EGE İNŞAAT İNEGÖL ORHANİYE VOLEYBOL",
+          "rank": 1,
+          "played": 8,
+          "wins": 8,
+          "losses": 0,
+          "points": 24,
+          "setsWon": 24,
+          "setsLost": 0
+        },
+        {
+          "id": "2831",
+          "name": "EKER SPOR",
+          "rank": 2,
+          "played": 8,
+          "wins": 7,
+          "losses": 1,
+          "points": 20,
+          "setsWon": 21,
+          "setsLost": 9
+        },
+        {
+          "id": "2866",
+          "name": "KARACABEY BELEDİYE",
+          "rank": 3,
+          "played": 8,
+          "wins": 5,
+          "losses": 3,
+          "points": 16,
+          "setsWon": 17,
+          "setsLost": 11
+        },
+        {
+          "id": "2839",
+          "name": "ESKİŞEHİR ŞEHİR KOLEJİ EĞT. KÜLTÜR",
+          "rank": 4,
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "points": 14,
+          "setsWon": 17,
+          "setsLost": 14
+        },
+        {
+          "id": "2876",
+          "name": "KOÇ SPOR",
+          "rank": 5,
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "points": 12,
+          "setsWon": 16,
+          "setsLost": 17
+        },
+        {
+          "id": "2889",
+          "name": "MG SPOR",
+          "rank": 6,
+          "played": 8,
+          "wins": 3,
+          "losses": 5,
+          "points": 6,
+          "setsWon": 12,
+          "setsLost": 21
+        },
+        {
+          "id": "2838",
+          "name": "ESKİŞEHİR PEYMAN SPOR",
+          "rank": 7,
+          "played": 8,
+          "wins": 2,
+          "losses": 6,
+          "points": 7,
+          "setsWon": 11,
+          "setsLost": 21
+        },
+        {
+          "id": "2851",
+          "name": "GEMLİK İSTİKLAL SPOR",
+          "rank": 8,
+          "played": 8,
+          "wins": 2,
+          "losses": 6,
+          "points": 5,
+          "setsWon": 9,
+          "setsLost": 22
+        },
+        {
+          "id": "2807",
+          "name": "BURSA FETHİYE 1973 SPOR",
+          "rank": 9,
+          "played": 8,
+          "wins": 1,
+          "losses": 7,
+          "points": 4,
+          "setsWon": 9,
+          "setsLost": 21
+        },
+        {
+          "id": "2766",
+          "name": "YALOVA ÇİFTLİKKÖY BLD. SPOR",
+          "rank": 10,
+          "played": 0,
+          "wins": 0,
+          "losses": 0,
+          "points": 0,
+          "setsWon": 0,
+          "setsLost": 0
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "teams": [
+        {
+          "id": "2811",
+          "name": "CADENCE BOYA GÖLCÜK İHSANİYE",
+          "rank": 1,
+          "played": 12,
+          "wins": 12,
+          "losses": 0,
+          "points": 36,
+          "setsWon": 36,
+          "setsLost": 0
+        },
+        {
+          "id": "2875",
+          "name": "KOCAELİ VOLEYBOL AKADEMİ",
+          "rank": 2,
+          "played": 12,
+          "wins": 10,
+          "losses": 2,
+          "points": 31,
+          "setsWon": 32,
+          "setsLost": 7
+        },
+        {
+          "id": "2874",
+          "name": "KOCAELİ NİCOMEDİA AKADEMİ",
+          "rank": 3,
+          "played": 12,
+          "wins": 8,
+          "losses": 4,
+          "points": 24,
+          "setsWon": 26,
+          "setsLost": 13
+        },
+        {
+          "id": "2907",
+          "name": "SİYAH KUĞULAR VOLEYBOL",
+          "rank": 4,
+          "played": 12,
+          "wins": 7,
+          "losses": 5,
+          "points": 20,
+          "setsWon": 22,
+          "setsLost": 20
+        },
+        {
+          "id": "2902",
+          "name": "SERDİVAN BLD. SPOR",
+          "rank": 5,
+          "played": 12,
+          "wins": 7,
+          "losses": 5,
+          "points": 19,
+          "setsWon": 23,
+          "setsLost": 21
+        },
+        {
+          "id": "2849",
+          "name": "GEBZE GENÇLİK VE SPOR",
+          "rank": 6,
+          "played": 12,
+          "wins": 6,
+          "losses": 6,
+          "points": 17,
+          "setsWon": 20,
+          "setsLost": 23
+        },
+        {
+          "id": "2828",
+          "name": "DÜZCE 1907 SPOR",
+          "rank": 7,
+          "played": 12,
+          "wins": 5,
+          "losses": 7,
+          "points": 15,
+          "setsWon": 15,
+          "setsLost": 25
+        },
+        {
+          "id": "2829",
+          "name": "DÜZCE VOLEYBOL",
+          "rank": 8,
+          "played": 12,
+          "wins": 4,
+          "losses": 8,
+          "points": 13,
+          "setsWon": 16,
+          "setsLost": 25
+        },
+        {
+          "id": "2806",
+          "name": "BOLU ATATÜRK ANADOLU LİSESİ",
+          "rank": 9,
+          "played": 11,
+          "wins": 2,
+          "losses": 9,
+          "points": 8,
+          "setsWon": 11,
+          "setsLost": 29
+        },
+        {
+          "id": "2808",
+          "name": "BÜYÜK KARTEPE SPOR",
+          "rank": 10,
+          "played": 12,
+          "wins": 2,
+          "losses": 10,
+          "points": 7,
+          "setsWon": 13,
+          "setsLost": 31
+        },
+        {
+          "id": "2865",
+          "name": "KARABÜK GENÇLİK SPOR",
+          "rank": 11,
+          "played": 11,
+          "wins": 2,
+          "losses": 9,
+          "points": 5,
+          "setsWon": 9,
+          "setsLost": 29
+        },
+        {
+          "id": "2981",
+          "name": "BARTIN VOLLEY ACADEMY",
+          "rank": 12,
+          "played": 0,
+          "wins": 0,
+          "losses": 0,
+          "points": 0,
+          "setsWon": 0,
+          "setsLost": 0
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "teams": [
+        {
+          "id": "2783",
+          "name": "ANKARA DSİ",
+          "rank": 1,
+          "played": 11,
+          "wins": 11,
+          "losses": 0,
+          "points": 32,
+          "setsWon": 33,
+          "setsLost": 5
+        },
+        {
+          "id": "2890",
+          "name": "MISIROĞLU BEYTEPE",
+          "rank": 2,
+          "played": 10,
+          "wins": 8,
+          "losses": 2,
+          "points": 24,
+          "setsWon": 25,
+          "setsLost": 9
+        },
+        {
+          "id": "2919",
+          "name": "TVF SPOR LİSESİ",
+          "rank": 3,
+          "played": 11,
+          "wins": 8,
+          "losses": 3,
+          "points": 24,
+          "setsWon": 27,
+          "setsLost": 13
+        },
+        {
+          "id": "2898",
+          "name": "PTT",
+          "rank": 4,
+          "played": 11,
+          "wins": 8,
+          "losses": 3,
+          "points": 23,
+          "setsWon": 28,
+          "setsLost": 15
+        },
+        {
+          "id": "2852",
+          "name": "GÖLBAŞI İNCEK SPOR",
+          "rank": 5,
+          "played": 11,
+          "wins": 6,
+          "losses": 5,
+          "points": 19,
+          "setsWon": 22,
+          "setsLost": 16
+        },
+        {
+          "id": "2914",
+          "name": "MKE ANKARAGÜCÜ T.E.B.",
+          "rank": 6,
+          "played": 10,
+          "wins": 6,
+          "losses": 4,
+          "points": 18,
+          "setsWon": 20,
+          "setsLost": 14
+        },
+        {
+          "id": "2837",
+          "name": "ERYAMAN GELİŞİM",
+          "rank": 7,
+          "played": 11,
+          "wins": 3,
+          "losses": 8,
+          "points": 9,
+          "setsWon": 13,
+          "setsLost": 27
+        },
+        {
+          "id": "2921",
+          "name": "VEGA ATLETİK",
+          "rank": 8,
+          "played": 10,
+          "wins": 2,
+          "losses": 8,
+          "points": 5,
+          "setsWon": 7,
+          "setsLost": 27
+        },
+        {
+          "id": "2782",
+          "name": "ANKARA BAROSU",
+          "rank": 9,
+          "played": 10,
+          "wins": 1,
+          "losses": 9,
+          "points": 3,
+          "setsWon": 6,
+          "setsLost": 27
+        },
+        {
+          "id": "2817",
+          "name": "ÇAYYOLU SPORTSA",
+          "rank": 10,
+          "played": 11,
+          "wins": 0,
+          "losses": 11,
+          "points": 2,
+          "setsWon": 5,
+          "setsLost": 33
+        },
+        {
+          "id": "2869",
+          "name": "KAVAK SPOR",
+          "rank": 11,
+          "played": 0,
+          "wins": 0,
+          "losses": 0,
+          "points": 0,
+          "setsWon": 0,
+          "setsLost": 0
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "teams": [
+        {
+          "id": "2913",
+          "name": "MEDİA FİRST TEK METAL SPORTİF",
+          "rank": 1,
+          "played": 9,
+          "wins": 9,
+          "losses": 0,
+          "points": 27,
+          "setsWon": 27,
+          "setsLost": 3
+        },
+        {
+          "id": "2859",
+          "name": "İLBANK",
+          "rank": 2,
+          "played": 9,
+          "wins": 8,
+          "losses": 1,
+          "points": 23,
+          "setsWon": 25,
+          "setsLost": 6
+        },
+        {
+          "id": "2912",
+          "name": "TED ANKARA KOLEJLİLER",
+          "rank": 3,
+          "played": 9,
+          "wins": 6,
+          "losses": 3,
+          "points": 17,
+          "setsWon": 21,
+          "setsLost": 15
+        },
+        {
+          "id": "2835",
+          "name": "ENGLISH TIME SPOR",
+          "rank": 4,
+          "played": 9,
+          "wins": 5,
+          "losses": 4,
+          "points": 16,
+          "setsWon": 19,
+          "setsLost": 15
+        },
+        {
+          "id": "2800",
+          "name": "BAŞKENT ZİRVE",
+          "rank": 5,
+          "played": 9,
+          "wins": 5,
+          "losses": 4,
+          "points": 14,
+          "setsWon": 18,
+          "setsLost": 16
+        },
+        {
+          "id": "2813",
+          "name": "ÇABA SPOR",
+          "rank": 6,
+          "played": 9,
+          "wins": 4,
+          "losses": 5,
+          "points": 12,
+          "setsWon": 18,
+          "setsLost": 19
+        },
+        {
+          "id": "2772",
+          "name": "AHMET HAMDİ TANPINAR ORTAOKULU",
+          "rank": 7,
+          "played": 9,
+          "wins": 4,
+          "losses": 5,
+          "points": 12,
+          "setsWon": 15,
+          "setsLost": 18
+        },
+        {
+          "id": "2840",
+          "name": "ETİMESGUT BLD. GELİŞİM",
+          "rank": 8,
+          "played": 9,
+          "wins": 3,
+          "losses": 6,
+          "points": 8,
+          "setsWon": 9,
+          "setsLost": 22
+        },
+        {
+          "id": "2924",
+          "name": "YEDİDAĞ SPOR",
+          "rank": 9,
+          "played": 9,
+          "wins": 1,
+          "losses": 8,
+          "points": 4,
+          "setsWon": 6,
+          "setsLost": 24
+        },
+        {
+          "id": "2799",
+          "name": "BAŞKENT ARMA",
+          "rank": 10,
+          "played": 9,
+          "wins": 0,
+          "losses": 9,
+          "points": 2,
+          "setsWon": 7,
+          "setsLost": 27
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "teams": [
+        {
+          "id": "2856",
+          "name": "HATAY VOLEYBOL",
+          "rank": 1,
+          "played": 9,
+          "wins": 8,
+          "losses": 1,
+          "points": 23,
+          "setsWon": 24,
+          "setsLost": 7
+        },
+        {
+          "id": "2769",
+          "name": "ADANA B.ŞEHİR BLD. SPOR",
+          "rank": 2,
+          "played": 9,
+          "wins": 8,
+          "losses": 1,
+          "points": 22,
+          "setsWon": 25,
+          "setsLost": 10
+        },
+        {
+          "id": "2895",
+          "name": "OKURA LOJİSTİK MERSİN İHTİSAS",
+          "rank": 3,
+          "played": 9,
+          "wins": 7,
+          "losses": 2,
+          "points": 22,
+          "setsWon": 25,
+          "setsLost": 12
+        },
+        {
+          "id": "2915",
+          "name": "TOROSLAR BLD.",
+          "rank": 4,
+          "played": 9,
+          "wins": 6,
+          "losses": 3,
+          "points": 20,
+          "setsWon": 22,
+          "setsLost": 11
+        },
+        {
+          "id": "2771",
+          "name": "ADANA T.D.S.",
+          "rank": 5,
+          "played": 9,
+          "wins": 5,
+          "losses": 4,
+          "points": 15,
+          "setsWon": 18,
+          "setsLost": 15
+        },
+        {
+          "id": "2888",
+          "name": "MEV TOROS SPOR",
+          "rank": 6,
+          "played": 9,
+          "wins": 5,
+          "losses": 4,
+          "points": 14,
+          "setsWon": 18,
+          "setsLost": 15
+        },
+        {
+          "id": "2770",
+          "name": "ADANA SPORCU EĞİTİM SPOR",
+          "rank": 7,
+          "played": 9,
+          "wins": 3,
+          "losses": 6,
+          "points": 9,
+          "setsWon": 12,
+          "setsLost": 19
+        },
+        {
+          "id": "2925",
+          "name": "YENİŞEHİR GENÇLERBİRLİĞİ",
+          "rank": 8,
+          "played": 9,
+          "wins": 2,
+          "losses": 7,
+          "points": 7,
+          "setsWon": 13,
+          "setsLost": 22
+        },
+        {
+          "id": "2836",
+          "name": "EREĞLİ SÜMER SPOR",
+          "rank": 9,
+          "played": 9,
+          "wins": 1,
+          "losses": 8,
+          "points": 3,
+          "setsWon": 3,
+          "setsLost": 25
+        },
+        {
+          "id": "2911",
+          "name": "TARSUS AMERİKAN KOLEJİ",
+          "rank": 10,
+          "played": 9,
+          "wins": 0,
+          "losses": 9,
+          "points": 0,
+          "setsWon": 3,
+          "setsLost": 27
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "teams": [
+        {
+          "id": "2877",
+          "name": "KONELSİS ENERJİ SAMSUNSPOR",
+          "rank": 1,
+          "played": 9,
+          "wins": 9,
+          "losses": 0,
+          "points": 27,
+          "setsWon": 27,
+          "setsLost": 2
+        },
+        {
+          "id": "2894",
+          "name": "NOVA SPOR",
+          "rank": 2,
+          "played": 9,
+          "wins": 7,
+          "losses": 2,
+          "points": 22,
+          "setsWon": 23,
+          "setsLost": 8
+        },
+        {
+          "id": "2773",
+          "name": "AKÇA GRUP OSMANCIK BLD.",
+          "rank": 3,
+          "played": 9,
+          "wins": 7,
+          "losses": 2,
+          "points": 20,
+          "setsWon": 22,
+          "setsLost": 8
+        },
+        {
+          "id": "2857",
+          "name": "HOPA BELEDİYE",
+          "rank": 4,
+          "played": 9,
+          "wins": 6,
+          "losses": 3,
+          "points": 18,
+          "setsWon": 21,
+          "setsLost": 12
+        },
+        {
+          "id": "2768",
+          "name": "52 ÇAMLIK SPOR",
+          "rank": 5,
+          "played": 9,
+          "wins": 6,
+          "losses": 3,
+          "points": 17,
+          "setsWon": 19,
+          "setsLost": 14
+        },
+        {
+          "id": "2803",
+          "name": "BEŞİKDÜZÜ SPOR",
+          "rank": 6,
+          "played": 9,
+          "wins": 4,
+          "losses": 5,
+          "points": 11,
+          "setsWon": 14,
+          "setsLost": 17
+        },
+        {
+          "id": "2844",
+          "name": "SUPERPOOL FINDIKLI 1974",
+          "rank": 7,
+          "played": 9,
+          "wins": 3,
+          "losses": 6,
+          "points": 10,
+          "setsWon": 15,
+          "setsLost": 21
+        },
+        {
+          "id": "2899",
+          "name": "RİZE DNZ SPOR",
+          "rank": 8,
+          "played": 9,
+          "wins": 2,
+          "losses": 7,
+          "points": 6,
+          "setsWon": 6,
+          "setsLost": 22
+        },
+        {
+          "id": "2896",
+          "name": "BUFF GYM PARS AKADEMİ",
+          "rank": 9,
+          "played": 9,
+          "wins": 1,
+          "losses": 8,
+          "points": 4,
+          "setsWon": 7,
+          "setsLost": 24
+        },
+        {
+          "id": "2822",
+          "name": "ÇORUM ARENA SPOR",
+          "rank": 10,
+          "played": 9,
+          "wins": 0,
+          "losses": 9,
+          "points": 0,
+          "setsWon": 1,
+          "setsLost": 27
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "teams": [
+        {
+          "id": "2863",
+          "name": "KAHRAMANMARAŞ BÜYÜKŞEHİR BLD.",
+          "rank": 1,
+          "played": 13,
+          "wins": 12,
+          "losses": 1,
+          "points": 34,
+          "setsWon": 37,
+          "setsLost": 9
+        },
+        {
+          "id": "2833",
+          "name": "MSE FİLO ELAZIĞ EKOL SPOR",
+          "rank": 2,
+          "played": 13,
+          "wins": 11,
+          "losses": 2,
+          "points": 35,
+          "setsWon": 37,
+          "setsLost": 8
+        },
+        {
+          "id": "2870",
+          "name": "FORLİVA KAYSERİ ATLETİK SPOR",
+          "rank": 3,
+          "played": 13,
+          "wins": 11,
+          "losses": 2,
+          "points": 31,
+          "setsWon": 34,
+          "setsLost": 11
+        },
+        {
+          "id": "2832",
+          "name": "ELAZIĞ BLD. SPOR",
+          "rank": 4,
+          "played": 13,
+          "wins": 10,
+          "losses": 3,
+          "points": 31,
+          "setsWon": 33,
+          "setsLost": 12
+        },
+        {
+          "id": "2871",
+          "name": "KAYSERİ CİMNASTİK SPOR",
+          "rank": 5,
+          "played": 13,
+          "wins": 9,
+          "losses": 4,
+          "points": 28,
+          "setsWon": 31,
+          "setsLost": 14
+        },
+        {
+          "id": "2887",
+          "name": "MERİNOS VOLEYBOL",
+          "rank": 6,
+          "played": 13,
+          "wins": 6,
+          "losses": 7,
+          "points": 18,
+          "setsWon": 18,
+          "setsLost": 23
+        },
+        {
+          "id": "2872",
+          "name": "KAYSERİ VOLEYBOL",
+          "rank": 7,
+          "played": 13,
+          "wins": 6,
+          "losses": 7,
+          "points": 16,
+          "setsWon": 21,
+          "setsLost": 26
+        },
+        {
+          "id": "2893",
+          "name": "NİCER HOTEL VOLEYBOL",
+          "rank": 8,
+          "played": 13,
+          "wins": 5,
+          "losses": 8,
+          "points": 17,
+          "setsWon": 21,
+          "setsLost": 26
+        },
+        {
+          "id": "2930",
+          "name": "ZEUGMA GAZİANTEP SPOR",
+          "rank": 9,
+          "played": 13,
+          "wins": 5,
+          "losses": 8,
+          "points": 14,
+          "setsWon": 19,
+          "setsLost": 28
+        },
+        {
+          "id": "2785",
+          "name": "ANTEPİA",
+          "rank": 10,
+          "played": 13,
+          "wins": 2,
+          "losses": 11,
+          "points": 7,
+          "setsWon": 11,
+          "setsLost": 34
+        },
+        {
+          "id": "2879",
+          "name": "MALATYA VOLEYBOL",
+          "rank": 11,
+          "played": 13,
+          "wins": 1,
+          "losses": 12,
+          "points": 3,
+          "setsWon": 4,
+          "setsLost": 36
+        },
+        {
+          "id": "2847",
+          "name": "GAZİANTEP BLD. SPOR",
+          "rank": 12,
+          "played": 13,
+          "wins": 0,
+          "losses": 13,
+          "points": 0,
+          "setsWon": 0,
+          "setsLost": 39
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "teams": [
+        {
+          "id": "2885",
+          "name": "MEGARON İNŞAAT",
+          "rank": 1,
+          "played": 8,
+          "wins": 8,
+          "losses": 0,
+          "points": 24,
+          "setsWon": 24,
+          "setsLost": 0
+        },
+        {
+          "id": "2825",
+          "name": "DİYARBAKIR B.ŞEHİR BLD. SPOR",
+          "rank": 2,
+          "played": 8,
+          "wins": 7,
+          "losses": 1,
+          "points": 21,
+          "setsWon": 21,
+          "setsLost": 5
+        },
+        {
+          "id": "2892",
+          "name": "MUŞ 1071 AKADEMİİ",
+          "rank": 3,
+          "played": 8,
+          "wins": 6,
+          "losses": 2,
+          "points": 18,
+          "setsWon": 18,
+          "setsLost": 8
+        },
+        {
+          "id": "2882",
+          "name": "MARGENÇ",
+          "rank": 4,
+          "played": 8,
+          "wins": 4,
+          "losses": 4,
+          "points": 12,
+          "setsWon": 14,
+          "setsLost": 13
+        },
+        {
+          "id": "2826",
+          "name": "DİYARBAKIR VOLEYBOLCULAR",
+          "rank": 5,
+          "played": 8,
+          "wins": 3,
+          "losses": 5,
+          "points": 10,
+          "setsWon": 14,
+          "setsLost": 16
+        },
+        {
+          "id": "2881",
+          "name": "MARDİN DERİK ROTA",
+          "rank": 6,
+          "played": 8,
+          "wins": 3,
+          "losses": 5,
+          "points": 9,
+          "setsWon": 11,
+          "setsLost": 16
+        },
+        {
+          "id": "2855",
+          "name": "HAKKARİ SPORTİF FAALİYETLER",
+          "rank": 7,
+          "played": 8,
+          "wins": 3,
+          "losses": 5,
+          "points": 4,
+          "setsWon": 10,
+          "setsLost": 19
+        },
+        {
+          "id": "2905",
+          "name": "SİLOPİ GELİŞİM FAALİYETLERİ",
+          "rank": 8,
+          "played": 8,
+          "wins": 2,
+          "losses": 6,
+          "points": 7,
+          "setsWon": 8,
+          "setsLost": 20
+        },
+        {
+          "id": "2904",
+          "name": "SİLOPİ BLD. SPORTİF FAALİYETLER",
+          "rank": 9,
+          "played": 8,
+          "wins": 0,
+          "losses": 8,
+          "points": 0,
+          "setsWon": 1,
+          "setsLost": 24
+        },
+        {
+          "id": "2906",
+          "name": "SİVEREK BELEDİYE SPOR",
+          "rank": 10,
+          "played": 0,
+          "wins": 0,
+          "losses": 0,
+          "points": 0,
+          "setsWon": 0,
+          "setsLost": 0
+        }
+      ]
+    }
+  ],
+  "firstLeagueTeams": [
+    {
+      "id": "2676",
+      "name": "AYDIN BÜYÜKŞEHİR BELEDİYE SPOR"
+    },
+    {
+      "id": "2677",
+      "name": "BAHÇELİEVLER BELEDİYE SPOR"
+    },
+    {
+      "id": "2680",
+      "name": "DENİZLİ BÜYÜKŞEHİR BELEDİYE SPOR"
+    },
+    {
+      "id": "2684",
+      "name": "İBB SPOR KULÜBÜ"
+    },
+    {
+      "id": "2688",
+      "name": "KARŞIYAKA"
+    },
+    {
+      "id": "2698",
+      "name": "YEŞİLYURT"
+    },
+    {
+      "id": "2681",
+      "name": "ECZACIBAŞI"
+    },
+    {
+      "id": "2678",
+      "name": "BODRUM BELEDİYESİ BODRUMSPOR"
+    },
+    {
+      "id": "2672",
+      "name": "AKHİSAR BELEDİYESPOR"
+    },
+    {
+      "id": "2675",
+      "name": "ATEŞ WIND POWER BERGAMA BELEDİYESİ SPOR"
+    },
+    {
+      "id": "2686",
+      "name": "İZMİR DSİ"
+    },
+    {
+      "id": "2697",
+      "name": "VAKIFBANK"
+    },
+    {
+      "id": "2682",
+      "name": "FENERBAHÇE MEDICANA"
+    },
+    {
+      "id": "2674",
+      "name": "ALTINORDU"
+    },
+    {
+      "id": "2691",
+      "name": "MERİNOS VOLEYBOL"
+    },
+    {
+      "id": "2689",
+      "name": "KUZEYBORU MAXİPİPE SPOR"
+    },
+    {
+      "id": "2694",
+      "name": "PTT"
+    },
+    {
+      "id": "2671",
+      "name": "07 MEGA SPOR"
+    },
+    {
+      "id": "2683",
+      "name": "İBA KİMYA TED ANKARA KOLEJLİLER"
+    },
+    {
+      "id": "2687",
+      "name": "KARAYOLLARI"
+    },
+    {
+      "id": "2685",
+      "name": "İLBANK"
+    },
+    {
+      "id": "2690",
+      "name": "TRENDY HOTELS MANAVGAT BELEDİYE SPOR"
+    },
+    {
+      "id": "2692",
+      "name": "MURATPAŞA BLD. AÇI KOLEJİ"
+    },
+    {
+      "id": "2679",
+      "name": "BÜYÜKŞEHİR BELEDİYESİ ANKARA SPOR"
+    },
+    {
+      "id": "2693",
+      "name": "NİLÜFER BELEDİYESPOR"
+    },
+    {
+      "id": "2695",
+      "name": "SAKARYA VOLEYBOL"
+    },
+    {
+      "id": "2673",
+      "name": "ALFEMO ZEREN SPOR"
+    },
+    {
+      "id": "2696",
+      "name": "SİGORTA SHOP SPOR"
+    }
+  ]
+}
